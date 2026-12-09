@@ -79,6 +79,12 @@ public class MerchantSeeder implements CommandLineRunner {
 
     apiKeyRepository.save(apiKey);
 
+    System.out.println("=============================================");
+    System.out.println("PSPSim Demo API Key: " + keyHash);
+    System.out.println("PSPSim Demo Webhook Key: " + webhookSecret);
+    System.out.println("Copy it now. It will not be shown again.");
+    System.out.println("=============================================");
+    System.out.println("");
     System.out.println("Database successfully seeded");
   }
 
