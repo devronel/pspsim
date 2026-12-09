@@ -7,7 +7,7 @@ description: Write or improve a README for any project, as text for the user to 
 
 ## Rules
 
-- Only write text. **Never** edit, create, or delete files, and never run git commands that change state.
+- Only write text. **Never** edit, create, or delete files unless the users tell you, and never run git commands that change state.
 - Read-only inspection is OK (list files, read `package.json`, config files, existing README) to understand the project.
 - Only describe what you can see in the project. Never invent features, commands, or badges. If unsure, ask.
 
